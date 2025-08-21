@@ -1,0 +1,71 @@
+div.stamp {
+	max-width: 25%;
+	min-width: 25%;
+	height: 345px;
+	float: left;
+	font-size: 1.2em;
+}
+img.stamp_img {
+	max-width: 90%;
+	max-height:200px;
+}
+span.stamp_name a{
+	font-weight: bold;
+	font-size: 1.2em;
+	display: block;
+	line-height: 1.3em;
+	color: #222222;
+}
+.stamp_info  {
+	display: block;
+}
+.stamp_price {
+	color: #990000;
+	font-weight: bold;
+	display: block;
+}
+.stamp_price p {
+	font-size: 1.3em;
+}
+.stamp_price .plain {
+	color: #000000;
+	font-weight: normal;
+}
+.stamp_price a.add-to-cart {
+	text-decoration: underline;
+	padding-left: 10px;
+	margin-left: 3px;
+	background-image: url('images/button_add_small.png');
+	background-repeat: no-repeat;
+	background-position: left;
+}
+.stamp-detail {
+	width: 320px;
+	padding-right: 10px;
+	float: left;
+}
+.stamp-image {
+	width: 400px;
+	float: left;
+}
+.stamp-image img.detail-img-large {
+	max-width: 400px;
+}
+.stamp-image img.detail-img-small {
+	max-width: 72px;
+	margin: 0 161px;
+}
+
+.wait {
+	padding: 5px 0px;
+	margin-bottom: 10px;
+	border: 1px solid #DFD957;
+	font-size: 1.1em;
+	font-family: Verdana, Geneva, sans-serif;
+	text-align: center;
+	background-color: #F0EDAE;
+}
+
+#lbCenter {
+	z-index: 10000 !important;
+}

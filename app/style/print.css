@@ -1,0 +1,33 @@
+body {
+	margin-left: 50px;
+}
+
+.page-break{
+	page-break-after: always;
+}
+.cleared:after {
+	content: ".";
+	display:block;
+	height:0;
+	clear:both;
+	visibility:hidden;
+}
+.print-invisible {
+	display: none;
+
+}
+.cover-page {
+	margin-top: 400px;
+}
+
+.cover-page, .cover-page h2, .cover-page h3 {
+	text-align: center;
+	width: 100%;
+}
+
+div.stamp {
+	height: auto;
+}
+.print-row {
+	margin-top: 20px;
+}
